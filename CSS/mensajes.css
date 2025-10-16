@@ -1,0 +1,12 @@
+.mensaje-error
+{
+    color: #9b1515;
+    font-weight: bold;
+    background-color: #ec7171;
+}
+.mensaje-ok
+{
+    color: #184e08;
+    font-weight: bold;
+    background-color: #ccf1c1;
+}
